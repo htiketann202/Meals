@@ -8,3 +8,4 @@ public interface IQrCheckinService
     Task<ApiResponse<QrCheckinResponse>> VerifyAndCheckinAsync(int scannedByUserId, QrVerifyRequest request);
     Task<ApiResponse<QrCheckinResponse>> ConfirmPaymentAndPickupAsync(int scannedByUserId, ConfirmPaymentPickupRequest request);
 }
+// Admin side branch setup
